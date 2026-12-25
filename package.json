@@ -1,0 +1,23 @@
+{
+  "name": "biddelta",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "python -m biddelta.fixtures && vite build",
+    "test": "python -m pytest -q",
+    "test:ui": "node tests/browser.mjs",
+    "start": "python -m biddelta"
+  },
+  "dependencies": {
+    "@fontsource-variable/public-sans": "5.2.7",
+    "lucide-react": "0.468.0",
+    "pdfjs-dist": "5.4.624",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "playwright": "1.60.0",
+    "vite": "6.4.3"
+  }
+}
